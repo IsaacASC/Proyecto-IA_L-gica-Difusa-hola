@@ -1,0 +1,7 @@
+caso,P10,P50,P90,referencia,exceso_%,amplitud_%,prioridad,categoria,prioridad_esperada,reglas_cfe,ok
+C1,56,80,104,80.0,0.0,60.0,12.5,baja,12.5,,True
+C2,96,120,144,80.0,50.0,60.0,60.667,media,60.667,R1:activada,True
+C3,96,144,176,80.0,80.0,100.0,91.25,alta,91.25,,True
+C4,96,120,144,80.0,50.0,60.0,60.667,media,60.667,R1:pendiente,True
+C5,96,120,144,,,,,,,R1:activada,True
+C6,76,96,116,80.0,20.0,50.0,23.333,baja,23.333,,True
